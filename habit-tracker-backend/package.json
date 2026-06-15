@@ -1,0 +1,10 @@
+{
+  "name": "habit-tracker-backend",
+  "version": "1.0.0",
+  "description": "Serverless backend for Chrome Extension",
+  "main": "api/track.js",
+  "dependencies": {
+    "@google/generative-ai": "^0.3.1",
+    "@supabase/supabase-js": "^2.39.8"
+  }
+}
